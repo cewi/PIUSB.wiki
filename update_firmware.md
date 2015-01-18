@@ -1,0 +1,14 @@
+# Upgrade firmware
+
+Verbinde dich erneut mit dem Raspberry PI per SSH Session und copy and paste den folgenden Code auf die Konsole:
+
+    cd /var/tmp
+    wget https://raw.githubusercontent.com/cewi/PIUSB/master/scripts/update_raspbian_and_firmware.sh
+    sudo chmod u+x update_raspbian_and_firmware.sh
+    sudo ./update_raspbian_and_firmware.sh
+
+Dies bewirkt:
+* Update auf das neueste raspbian
+* Update auf die neueste firmware
+
+Nach dem Ausführen des Scripts bootet der Raspberry PI erneut.
