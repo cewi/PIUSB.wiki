@@ -2,7 +2,7 @@
 
 Das folgende Setup konfiguriert eine Raspberry Pi so, dass er nach dem Booten automatisch alle Mediendateien (Bilder, Audio- und Video-Clips ) über den HDMI-Ausgang abspielt, die er auf einem angeschlossenen USB-Stick findet. Die Reihenfolge ergibt sich aus den Dateinamen. 
 
-(This describes how to configure a raspberry pi to play automatically all media files from a plugged usb-stick in an endless presentation. It's mostly based on the work of Peter van Nes. If you read carefully his [instructions](http://www.reddipped.com/2014/06/grandpas-family-channel/), you will have no problem understanding what's going on here. 
+_This describes how to configure a raspberry pi to play automatically all media files from a plugged usb-stick in an endless presentation. It's mostly based on the work of Peter van Nes. If you read carefully his [instructions](http://www.reddipped.com/2014/06/grandpas-family-channel/), you will have no problem understanding what's going on here. _
 
 ##Was wird gebraucht:
 * 1 RaspberryPi
