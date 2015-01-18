@@ -1,4 +1,4 @@
-# Upgrade firmware
+# Raspbian und Firmware auf die neueste Version bringen
 
 Verbinde dich erneut mit dem Raspberry PI per SSH Session und copy and paste den folgenden Code auf die Konsole:
 
