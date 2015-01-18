@@ -18,6 +18,6 @@ Dies bewirkt:
 * Automatisches Anmelden als User pi
 * Leichtes Overclocking
 * Arbeitsspeicher der GPU auf 64 MB einstellen
-* Die ganze SSD für das Dateisystem nutzen
+* Die ganze SSD für das Dateisystem nutzen (Falls mit Noobs installiert wurde, ist dies nicht nötig. Die entsprechende Meldung mit 'ok' bestätigen)
 
 Wenn das Script abgearbeitet ist, bootet der Raspberry Pi neu.
