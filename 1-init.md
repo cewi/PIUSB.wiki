@@ -20,4 +20,4 @@ Dies bewirkt:
 * Arbeitsspeicher der GPU auf 64 MB einstellen
 * Die ganze SSD für das Dateisystem nutzen (Falls mit Noobs installiert wurde, ist dies nicht nötig. Die entsprechende Meldung mit 'ok' bestätigen)
 
-Wenn das Script abgearbeitet ist, bootet der Raspberry Pi neu. Als nächstes spiele die [Updates](https://github.com/cewi/PIUSB/wiki/updates) ein
+Wenn das Script abgearbeitet ist, bootet der Raspberry Pi neu. Als nächstes spiele die [Updates](https://github.com/cewi/PIUSB/wiki/2-updates) ein
