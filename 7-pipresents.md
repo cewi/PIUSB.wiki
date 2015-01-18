@@ -14,3 +14,5 @@ Dieses Skript installiert:
 * [pexpect](http://sourceforge.net/projects/pexpect/), in der etwas älteren Version 2.3 (Versuche, stattdessen eine neuere Version zu verwenden, schlugen bei mir fehl)
 
 Außerdem wird ein vorbereitetes Profil für PiPresents eingespielt und der Desktop so vorkonfguriert, dass der Player mit diesem Profil automatisch startet. Das hier verwendete Profil baut auf der Vorlage [liveshow](https://github.com/KenT2/pipresents-next/blob/master/pp_home/pp_profiles/ppt_liveshow/pp_showlist.json) auf. [Peter Vasen](http://www.weser-echo.de/pipresents_manual_1_2_3_de.pdf) hat die Anleitung für die verwendete Version 1.2.3d ins Deutsche übersetzt. Damit kann das Profil leicht abgeändert werden.
+
+Damit ist die Konfiguration abgeschlossen. Den Pi von der Stromversorgung trennen, USB-Stick mit den Mediendateien anschließen. Neu starten. Fertig!
