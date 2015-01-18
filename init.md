@@ -9,7 +9,7 @@ Das Anfangspasswort des Users 'pi' ist übrigens 'raspberry'
 Wenn Du eingeloggt bist, copy and paste die folgenden Code-Zeilen in die Console und führe sie aus:
 
     cd /var/tmp
-    wget https://raw.githubusercontent.com/cewi/PIUSB/blob/master/scripts/init_pi.sh
+    wget https://raw.githubusercontent.com/cewi/PIUSB/master/scripts/init_pi.sh
     sudo chmod u+x init_pi.sh
     sudo ./init_pi.sh
 
