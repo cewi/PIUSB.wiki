@@ -18,3 +18,5 @@ Dies bewirkt:
 * preload benützen und mount optimieren
 * IP v6 abschalten
 * rsyslog durch syslog ersetzen und das Rotieren der Logfiles einstellen
+
+Als nächstes wird der [Desktop](https://github.com/cewi/PIUSB/wiki/6-desktop) vorbereitet.
