@@ -1,0 +1,23 @@
+# Raspberry konfigurieren
+
+Dein raspberry pi sollte nun laufen. Starte eine SSH Session zu Deinem PI als User ‘pi’ (Unter Windows bspw. mit dem Programm putty). Falls Du die ip-Adresse Deines Raspberry PIs nicht weißt, versuche es mit ‘raspberry’ als hostname.
+
+     ssh pi@raspberry
+
+Das Anfangspasswort des Users 'pi' ist übrigens 'raspberry' 
+
+Wenn Du eingeloggt bist, copy and paste die folgenden Code-Zeilen:
+
+    cd /var/tmp
+    wget https://raw.githubusercontent.com/cewi/PIUSB/master/scripts/init_pi.sh
+    sudo chmod u+x init_pi.sh
+    sudo ./init_pi.sh
+
+Dies bewirkt:
+* Direktes Booten zum Desktop
+* Automatisches Anmelden als User pi
+* Leichtes Overclocking
+* Arbeitsspeicher der GPU auf 64 MB einstellen
+* Die ganze SSD für das Dateisystem nutzen
+
+Wenn das Script abgearbeitet ist, bootet der Raspberry Pi neu.
