@@ -7,7 +7,7 @@ Verbinde dich erneut mit dem Raspberry PI per SSH Session und copy and paste den
     sudo chmod u+x update_raspbian_and_firmware.sh
     sudo ./update_raspbian_and_firmware.sh
 
-Dies bewirkt:
+Dies lädt wiederum ein Skript, das Folgendes bewirkt:
 * Update auf das neueste raspbian
 * Update auf die neueste firmware
 
