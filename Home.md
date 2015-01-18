@@ -15,7 +15,7 @@ _This describes how to configure a raspberry pi to play automatically all media 
 Falls alles gekauft werden muss, und ein RaspberryPi Modell B+ verwendet wird, kommt das Ganze auf ca. 50-60 €.
 
 ##Installation:
-* Raspbian auf SD-Karte installieren. Ich bin den Weg über Noobs gegangen: http://www.raspberrypi.org/help/noobs-setup/ Achtung: Deutsche Tastaturbelegung auswählen. Keine zusätzlichen OS installieren, da der raspi sonst im Bootloader wartet.
+* Raspbian auf SD-Karte installieren. Ich bin den einfachtsen Weg über Noobs gegangen: http://www.raspberrypi.org/help/noobs-setup/ Es gibt auch eine leicht verständliche deutsche [Anleitung](http://developer-blog.net/hardware/raspberrypi/raspberry-pi-noobs-anleitung/) dazu. Achtung: Deutsche Tastaturbelegung auswählen. Keine zusätzlichen OS installieren, da der raspi sonst im Bootloader wartet.
 
 ## Konfiguration
 Für die Einstellarbeiten gibt es hier einige Skripte, die auf der Arbeit von Peter van Nes [reddipped](https://github.com/reddipped/PIChannel) basieren. Danke! 
