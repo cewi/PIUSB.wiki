@@ -9,14 +9,14 @@ Wie immer den folgenden Code nach dem Anmelden mit SSH per copy and paste auf di
     sudo chmod u+x config_raspbian.sh
     sudo ./config_raspbian.sh
 
-Dies bewirkt:
+Dieses Skript bewirkt:
 
-* Demo-Datein und Spiele löschen
-* OpenSSH durch [dropbear SSH](https://matt.ucc.asn.au/dropbear/dropbear.html) ersetzen, das deutlich weniger Arbeitsspeicher braucht
-* timezone auf Europe/Berlin setzten (ggf. im Skript [config_raspbian.sh](https://github.com/cewi/PIUSB/blob/master/scripts/config_raspbian.sh) ändern)
-* tty2-tty6 abschalten
-* preload benützen und mount optimieren
-* IP v6 abschalten
-* rsyslog durch syslog ersetzen und das Rotieren der Logfiles einstellen
+* löscht Demo-Dateien und Spiele
+* ersetzt OpenSSH durch [dropbear SSH](https://matt.ucc.asn.au/dropbear/dropbear.html), das deutlich weniger Arbeitsspeicher braucht
+* setzt die Timezone auf Europe/Berlin (ggf. im Skript [config_raspbian.sh](https://github.com/cewi/PIUSB/blob/master/scripts/config_raspbian.sh) ändern)
+* schaltet die tty2-tty6 ab
+* konfiguriert preload und optimiert mount
+* schaltet IP v6 ab
+* ersetzt rsyslog durch syslog und stellt das Rotieren der Logfiles ein
 
 Als nächstes wird der [Desktop](https://github.com/cewi/PIUSB/wiki/6-desktop) vorbereitet.
