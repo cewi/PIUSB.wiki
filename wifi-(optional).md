@@ -12,3 +12,5 @@ Verbinde Dich erneut mit dem Raspberry PI und cut and paste den folgenden Code:
 Dies bewirkt:
 * Wifi Setup
 * Installiert das Wifi monitoring script
+
+Als nächstes spielen wir ein [Bootlogo](https://github.com/cewi/PIUSB/wiki/Bootlogo) ein.
