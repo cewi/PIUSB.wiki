@@ -13,3 +13,4 @@ Damit wird
 * Der Bildschirmschoner ausgeschaltet
 * Der Mauszeiger entfernt
 
+Zuletzt wird [PiPresents](https://github.com/cewi/PIUSB/wiki/7-pipresents) installiert und konfiguriert.
