@@ -1,8 +1,11 @@
 # Raspberry konfigurieren
 
 Dein raspberry pi sollte nun laufen. Starte eine SSH Session zu Deinem PI als User ‘pi’ (Unter Windows bspw. mit dem Programm putty). Falls Du die ip-Adresse Deines Raspberry PIs nicht weißt, versuche es mit ‘raspberry’ als hostname.
-    ssh pi@raspberry
+
+     ssh pi@raspberry
+
 Das Anfangspasswort des Users 'pi' ist übrigens 'raspberry' 
+
 Wenn Du eingeloggt bist, 
 
 Enable the Desktop
