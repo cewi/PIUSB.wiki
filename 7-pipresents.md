@@ -10,5 +10,5 @@
 Dieses Skript installiert:
 * [PiPresents-next](https://github.com/KenT2/pipresents-next)
 * python-tk, python-imaging, python-imaging-tk, x11-xserver-utils, unclutter, mplayer, uzbl, die alle für PiPresents gebraucht werden
-* usbmount, nach der Anleitung von [Krausnes Online](http://krausens-online.de/debianraspbian-usb-automatisch-mounten/) um USB-Sticks automatisch einzubinden
+* usbmount, nach der Anleitung von [Krausens Online](http://krausens-online.de/debianraspbian-usb-automatisch-mounten/), um USB-Sticks automatisch einzubinden
 * [pexpect](http://sourceforge.net/projects/pexpect/), in der etwas älteren Version 2.3 (Versuche, stattdessen eine neuere Version zu verwenden, schlugen bei mir fehl)
