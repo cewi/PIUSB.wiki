@@ -3,7 +3,7 @@
 Der default Desktop von Raspbian zeigt eine Haufen Icons und hat einen weißen Hintergrund. Die nächsten Zeilen wie immer per copy and paste von der Konsole starten:
 
     cd /var/tmp
-    wget wget https://raw.githubusercontent.com/cewi/PIUSB/master/scripts/config_desktop.sh
+    wget https://raw.githubusercontent.com/cewi/PIUSB/master/scripts/config_desktop.sh
     chmod u+x config_desktop.sh
     ./config_desktop.sh
 
