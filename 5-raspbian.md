@@ -5,7 +5,7 @@ Mit diesem Skript werden unnötige Dateien gelöscht, um Platz zu sparen und ein
 Wie immer den folgenden Code nach dem Anmelden mit SSH per copy and paste auf die Kommandozeile transferieren: 
 
     cd /var/tmp
-    wget wget https://raw.githubusercontent.com/cewi/PIUSB/master/scripts/config_raspbian.sh
+    wget https://raw.githubusercontent.com/cewi/PIUSB/master/scripts/config_raspbian.sh
     sudo chmod u+x config_raspbian.sh
     sudo ./config_raspbian.sh
 
