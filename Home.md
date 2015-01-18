@@ -24,5 +24,6 @@ Für die Einstellarbeiten gibt es hier einige Skripte, die auf der Arbeit von [P
 
 ##TODO
 * Masterskript, das alle Einzelskripte nacheinander startet und reboots übersteht
+* Config-Dateien durch Skripte zuerst löschen, damit Skripte bei Bedarf mehrmals ausgeführt werden können.
  
 
