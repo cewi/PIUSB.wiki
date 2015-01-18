@@ -10,9 +10,9 @@ Das folgende Setup konfiguriert eine Raspberry Pi so, dass er nach dem Booten au
 * 1 Netzteil
 * 1 HDMI-Kabel
 * (Internetzugang, Maus und Tatstatur nur für die Installation) 
-Falls alles gekauft werden muss, und ein RaspberryPi Modell B+ verwendet wird, kommt das ganze auf ca. 50-60 €.
-
 * 1 USB-Stick (Grafik-Dateien können bspw. mit der Funktion "als Bilder speichern" in Powerpoint oder mit "exportieren" aus LibreOffice erzeugt werden. Das Format (Grafiken und Video) sollte am besten 1920 x 1080 gewählt werden). 
+
+Falls alles gekauft werden muss, und ein RaspberryPi Modell B+ verwendet wird, kommt das ganze auf ca. 50-60 €.
 
 ##Installation:
 * Raspbian auf SD-Karte installieren. Ich bin den Weg über Noobs gegangen: http://www.raspberrypi.org/help/noobs-setup/ Achtung: Deutsche Tastaturbelegung auswählen. Keine zusätzlichen OS installieren, da der raspi sonst im Bootloader wartet.
