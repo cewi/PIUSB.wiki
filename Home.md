@@ -18,9 +18,9 @@ Falls alles gekauft werden muss, und ein RaspberryPi Modell B+ verwendet wird, k
 * Raspbian auf SD-Karte installieren. Ich bin den einfachsten Weg über [Noobs](http://www.raspberrypi.org/help/noobs-setup/) gegangen. Es gibt auch eine leicht verständliche deutsche [Anleitung](http://developer-blog.net/hardware/raspberrypi/raspberry-pi-noobs-anleitung/) dazu. Achtung: Deutsche Tastaturbelegung auswählen. Keine zusätzlichen OS installieren, da der raspi sonst im Bootloader wartet.
 
 ## Konfiguration
-Für die Einstellarbeiten gibt es hier einige Skripte, die auf der Arbeit von Peter van Nes [reddipped](https://github.com/reddipped/PIChannel) basieren. Danke! 
+Für die Einstellarbeiten gibt es hier einige Skripte, die auf der Arbeit von [Peter van Nes / reddipped](https://github.com/reddipped/PIChannel) basieren. Danke! 
 
-[Hier](https://github.com/cewi/PIUSB/wiki/1-init) startet die Grundkonfiguration.
+#[Hier](https://github.com/cewi/PIUSB/wiki/1-init) startet die Grundkonfiguration.
 
 ##TODO
 * Masterskript, das alle Einzelskripte nacheinander startet und reboots übersteht
