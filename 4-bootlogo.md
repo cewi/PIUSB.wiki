@@ -1,4 +1,4 @@
-# Bootlogo ändern
+# Bootlogo
 
 Statt der Startmeldungen spielen wir ein Bootlogo ein. Geeignet ist jedes png in der Auflösung 1920 x 1080. Passe das Script ggf. an, um Dein eigenes Bootlogo zu verwenden.
 
