@@ -2,17 +2,17 @@
 
 Das folgende Setup konfiguriert eine Raspberry Pi so, dass er nach dem Booten automatisch alle Mediendateien (Bilder, Audio- und Video-Clips ) über den HDMI-Ausgang abspielt, die er auf einem angeschlossenen USB-Stick findet. Die Reihenfolge ergibt sich aus den Dateinamen. 
 
-Grafik-Dateien können bspw. mit der Funktion "als Bilder speichern" in Powerpoint oder mit "exportieren" aus LibreOffice erzeugt werden. Das Format (Grafiken und Video) sollte am besten 1920 x 1080 gewählt werden. 
+(This describes how to configure a raspberry pi to play automatically all media files from a plugged usb-stick in an endless presentation. It's mostly based on the work of Peter Van Nes. If you read his [instructions](http://www.reddipped.com/2014/06/grandpas-family-channel/), you will have no problem understanding what's going on here. 
 
 ##Was wird gebraucht:
 * 1 RaspberryPi
 * 1 SD-Karte (4GB oder mehr)
-* 1 USB-Stick
 * 1 Netzteil
 * 1 HDMI-Kabel
 * (Internetzugang, Maus und Tatstatur nur für die Installation) 
-
 Falls alles gekauft werden muss, und ein RaspberryPi Modell B+ verwendet wird, kommt das ganze auf ca. 50-60 €.
+
+* 1 USB-Stick (Grafik-Dateien können bspw. mit der Funktion "als Bilder speichern" in Powerpoint oder mit "exportieren" aus LibreOffice erzeugt werden. Das Format (Grafiken und Video) sollte am besten 1920 x 1080 gewählt werden). 
 
 ##Installation:
 * Raspbian auf SD-Karte installieren. Ich bin den Weg über Noobs gegangen: http://www.raspberrypi.org/help/noobs-setup/ Achtung: Deutsche Tastaturbelegung auswählen. Keine zusätzlichen OS installieren, da der raspi sonst im Bootloader wartet.
