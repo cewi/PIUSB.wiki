@@ -9,7 +9,10 @@ Bevor es losgeht
 
 #Installation:
 * Raspbian auf SD-Karte installieren. Ich bin den Weg über Noobs gegangen: http://www.raspberrypi.org/help/noobs-setup/ Achtung: Deutsche Tastaturbelegung auswählen. Keine zusätzlichen OS installieren, da der raspi sonst im Bootloader wartet.
-* 
+
+# Konfiguration
+Für die Einstellarbeiten gibt es hier einige Scripte, die auf der Arbeit von Peter van Nes [reddipped](https://github.com/reddipped/PIChannel) basieren. Danke!
+* [init](https://github.com/cewi/PIUSB/wiki/init) für die Grundkonfiguration
 
 
 
