@@ -1,5 +1,10 @@
-Bevor es losgeht
-#Was wird gebraucht:
+# Raspberry Pi USB-Player
+
+Das folgende Setup konfiguriert eine Raspberry Pi so, dass er nach dem Booten automatisch alle Mediendateien (Bilder, Audio- und Video-Clips ) über den HDMI-Ausgang abspielt, die er auf einem angeschlossenen USB-Stick findet. Die Reihenfolge ergibt sich aus den Dateinamen. 
+
+Grafik-Dateien können bspw. mit der Funktion "als Bilder speichern" in Powerpoint oder mit "exportieren" aus LibreOffice erzeugt werden. Das Format (Grafiken und Video) sollte am besten 1920 x 1080 gewählt werden. 
+
+##Was wird gebraucht:
 * 1 RaspberryPi
 * 1 SD-Karte (4GB oder mehr)
 * 1 USB-Stick
@@ -7,16 +12,17 @@ Bevor es losgeht
 * 1 HDMI-Kabel
 * (Internetzugang, Maus und Tatstatur nur für die Installation) 
 
-#Installation:
+Falls alles gekauft werden muss, und ein RaspberryPi Modell B+ verwendet wird, kommt das ganze auf ca. 50-60 €.
+
+##Installation:
 * Raspbian auf SD-Karte installieren. Ich bin den Weg über Noobs gegangen: http://www.raspberrypi.org/help/noobs-setup/ Achtung: Deutsche Tastaturbelegung auswählen. Keine zusätzlichen OS installieren, da der raspi sonst im Bootloader wartet.
 
-# Konfiguration
-Für die Einstellarbeiten gibt es hier einige Scripte, die auf der Arbeit von Peter van Nes [reddipped](https://github.com/reddipped/PIChannel) basieren. Danke!
-* [init](https://github.com/cewi/PIUSB/wiki/init) für die Grundkonfiguration
+## Konfiguration
+Für die Einstellarbeiten gibt es hier einige Skripte, die auf der Arbeit von Peter van Nes [reddipped](https://github.com/reddipped/PIChannel) basieren. Danke! 
 
+[Hier](https://github.com/cewi/PIUSB/wiki/1-init) startet die Grundkonfiguration.
 
-
-* usbmount installieren http://krausens-online.de/debianraspbian-usb-automatisch-mounten/ Wichtig: /etc/usbmount/usbmount.conf wie beschrieben so anpassen, dass der User pi Schreibrechte hat.
-* (optional) zur Erleichterung der Verwaltung habe ich mir den ssh-Dämon konfiguriert und mc installiert. Hilfreich für die Fernwartung und das Testen ist auch ein VNC-Server. Anleitung hier: http://www.codeclinic.de/de/2014/01/raspberry-pi-tutorial-vnc-bei-raspbian-einrichten-teil-1/ 
-
+##TODO
+* Masterskript, das alle Einzelskripte nacheinander startet und reboots übersteht
+ 
 
