@@ -20,7 +20,7 @@ Falls alles gekauft werden muss, und ein RaspberryPi Modell B+ verwendet wird, k
 ## Konfiguration
 Für die Einstellarbeiten gibt es hier einige Skripte, die auf der Arbeit von [Peter van Nes / reddipped](https://github.com/reddipped/PIChannel) basieren. Danke! 
 
-#[Hier](https://github.com/cewi/PIUSB/wiki/1-init) startet die Grundkonfiguration.
+#[Hier](https://github.com/cewi/PIUSB/wiki/1-init) starten.
 
 ##TODO
 * Masterskript, das alle Einzelskripte nacheinander startet und reboots übersteht
