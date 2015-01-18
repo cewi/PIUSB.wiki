@@ -11,4 +11,4 @@ Dies bewirkt:
 * Update auf das neueste raspbian
 * Update auf die neueste firmware
 
-Nach dem Ausführen des Scripts bootet der Raspberry PI erneut. Entweder kannst Du als Nächstes [den WiFi-Adapter konfigurieren](https://github.com/cewi/PIUSB/wiki/wifi-(optional)) oder direkt 
+Nach dem Ausführen des Scripts bootet der Raspberry PI erneut. Entweder kannst Du als Nächstes [den WiFi-Adapter konfigurieren](https://github.com/cewi/PIUSB/wiki/3-wifi-(optional)) oder direkt das [Bootlogo](https://github.com/cewi/PIUSB/wiki/4-bootlogo) einspielen.
