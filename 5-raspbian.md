@@ -1,6 +1,6 @@
 # Raspbian konfigurieren
 
-Mit diesem Skript werden unnötige Dateien gelöscht, um Platz zu sparen und einige Optimierungen am Dateisystem Raspbian vorgenommen. 
+Mit diesem Skript werden unnötige Dateien gelöscht, um Platz zu sparen und einige Optimierungen am Dateisystem vorgenommen. 
 
 Wie immer den folgenden Code nach dem Anmelden mit SSH per copy and paste auf die Kommandozeile transferieren: 
 
