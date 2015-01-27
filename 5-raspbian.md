@@ -1,6 +1,6 @@
 # Raspbian konfigurieren
 
-Mit diesem Skript werden unnötige Dateien gelöscht, um Platz zu sparen und einige Optimierungen am Dateisystem vorgenommen. 
+Mit diesem Skript werden unnötige Dateien gelöscht, um Platz zu sparen und einige Optimierungen am Dateisystem vorgenommen. Die Ideen bzw. das Setup stammt größtenteils von [hier](https://extremeshok.com/1081/raspberry-pi-raspbian-tuning-optimising-optimizing-for-reduced-memory-usage/).
 
 Wie immer den folgenden Code nach dem Anmelden mit SSH per copy and paste auf die Kommandozeile transferieren: 
 
