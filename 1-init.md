@@ -6,7 +6,7 @@ Dein Raspberry PI sollte nun mit raspbian laufen. Starte eine SSH Session zu Dei
 
 Das Anfangspasswort des Users 'pi' ist übrigens 'raspberry'. Ändere das password ggf. mit 'passwd' auf der Konsole.
 
-Wenn Du eingeloggt bist, copy and paste die folgenden Code-Zeilen in die Console und führe sie aus:
+Wenn Du eingeloggt bist, copy and paste die folgenden Code-Zeilen in die Konsole und führe sie aus:
 
     cd /var/tmp
     wget https://raw.githubusercontent.com/cewi/PIUSB/master/scripts/init_pi.sh
