@@ -1,6 +1,6 @@
 # Raspberry Pi USB-Player
 
-Das folgende Setup konfiguriert einen Raspberry Pi so, dass er nach dem Booten automatisch alle Mediendateien (Bilder, Audio- und Video-Clips ) über den HDMI-Ausgang abspielt, die er auf einem angeschlossenen USB-Stick findet. Die Reihenfolge ergibt sich aus den Dateinamen. Dabei müssen nur einige Codezeilen per _copy and paste_ an den Raspberry Pi übertragen werden.
+Das folgende Setup konfiguriert einen Raspberry Pi so, dass er nach dem Booten automatisch alle Mediendateien (Bilder, Audio- und Video-Clips ) über den HDMI-Ausgang abspielt, die er auf einem angeschlossenen USB-Stick findet. Die Reihenfolge ergibt sich aus den Dateinamen. Dabei müssen nur einige Codezeilen per _copy and paste_ an den Raspberry Pi übertragen werden. Falls die skripte individuell angepasst werden sollen, empfiehlt sich ein fork des Projekts auf Github. Allerdings müssen dann die Pfade in den Codeschnipseln, die die Scripte laden auf das eigene Repository "umgelenkt" werden. 
 
 ##Was wird gebraucht:
 * RaspberryPi
