@@ -13,4 +13,4 @@ Dies bewirkt:
 * Wifi Setup
 * Installiert das Wifi monitoring script
 
-Als nächstes spielst Du ein [Bootlogo (optional)](https://github.com/cewi/PIUSB/wiki/4-bootlogo) ein, oder konfigurierst direkt [Raspbian](https://github.com/cewi/PIUSB/wiki/5-raspbian).
+Als nächstes spielst Du ein [Bootlogo (optional)](https://github.com/cewi/PIUSB/wiki/4-bootlogo-(optional)) ein, oder konfigurierst direkt [Raspbian](https://github.com/cewi/PIUSB/wiki/5-raspbian).
