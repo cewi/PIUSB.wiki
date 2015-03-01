@@ -10,4 +10,4 @@ Statt der Startmeldungen spielen wir ein Bootlogo ein. Geeignet ist dazu jede Pn
 Als nächstes konfigurieren wir das Betriebssystem [Raspbian](https://github.com/cewi/PIUSB/wiki/5-raspbian).
 
 ##TODO
-* ein schöneres Bootlogo
+* ein schöneres Bootlogo ;-)
